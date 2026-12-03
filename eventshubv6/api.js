@@ -7,7 +7,7 @@
   }
   function request(action, data = {}) {
     return new Promise((resolve, reject) => {
-      if (!API_URL || API_URL.includes('https://script.google.com/macros/s/AKfycbwXvnYFI4SkxAnPDEahNgM17-VbxF7sKwz6H1WA9y8PmGi00zIWzRlSkR1-G1TOTxbqJA/exec')) {
+      if (!API_URL || API_URL.includes('PASTE_YOUR_APPS_SCRIPT')) {
         reject(new Error('Configure the Apps Script Web App URL in config.js first.'));
         return;
       }
